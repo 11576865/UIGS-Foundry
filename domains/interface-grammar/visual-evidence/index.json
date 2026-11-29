@@ -60,7 +60,7 @@
       "entrypoint": "domains/interface-grammar/visual-evidence/images/ASS/ASS.CAPABILITIES_TOOL.FIXTURE_LANDSCAPE.png",
       "source_repository": "11576865/ASS-Workbench-Android",
       "source_revision": "918c577e7b6f483dae97cdd4e1937295cfe03d6e",
-      "sha256": "747446981c183d889de209c1a298f930af8a320aee00283e24ac8b07f35fa623",
+      "sha256": "ba455547624712f5df911991b1d1c293bbcda4bba7fd712ae96e651a9cf782f1",
       "image": {
         "width": 1600,
         "height": 1000
@@ -100,7 +100,7 @@
       "entrypoint": "domains/interface-grammar/visual-evidence/images/ASS/ASS.DIAGNOSTICS_TOOL.FIXTURE_LANDSCAPE.png",
       "source_repository": "11576865/ASS-Workbench-Android",
       "source_revision": "918c577e7b6f483dae97cdd4e1937295cfe03d6e",
-      "sha256": "868b8e2ef01403064291b52de0886fe35c3a69b0ba1baf4ac63d79e62e979582",
+      "sha256": "91e051469349d6693fa40f2e7cfbba6097ccac793582e9bc66d10aab85680ff9",
       "image": {
         "width": 1600,
         "height": 1000
@@ -981,7 +981,7 @@
         "entrypoint": "domains/interface-grammar/visual-evidence/images/ASS/ASS.CAPABILITIES_TOOL.FIXTURE_LANDSCAPE.png",
         "source_repository": "11576865/ASS-Workbench-Android",
         "source_revision": "918c577e7b6f483dae97cdd4e1937295cfe03d6e",
-        "sha256": "747446981c183d889de209c1a298f930af8a320aee00283e24ac8b07f35fa623",
+        "sha256": "ba455547624712f5df911991b1d1c293bbcda4bba7fd712ae96e651a9cf782f1",
         "image": {
           "width": 1600,
           "height": 1000
@@ -1025,7 +1025,7 @@
         "entrypoint": "domains/interface-grammar/visual-evidence/images/ASS/ASS.DIAGNOSTICS_TOOL.FIXTURE_LANDSCAPE.png",
         "source_repository": "11576865/ASS-Workbench-Android",
         "source_revision": "918c577e7b6f483dae97cdd4e1937295cfe03d6e",
-        "sha256": "868b8e2ef01403064291b52de0886fe35c3a69b0ba1baf4ac63d79e62e979582",
+        "sha256": "91e051469349d6693fa40f2e7cfbba6097ccac793582e9bc66d10aab85680ff9",
         "image": {
           "width": 1600,
           "height": 1000
