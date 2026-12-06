@@ -13,7 +13,7 @@
   "entrypoint": "domains/interface-grammar/visual-evidence/images/ASS/ASS.DIAGNOSTICS_TOOL.FIXTURE_LANDSCAPE.png",
   "source_repository": "11576865/ASS-Workbench-Android",
   "source_revision": "918c577e7b6f483dae97cdd4e1937295cfe03d6e",
-  "sha256": "91e051469349d6693fa40f2e7cfbba6097ccac793582e9bc66d10aab85680ff9",
+  "sha256": "675254783971a3cb43832d6915c1e15d6e78c128b8535dffe8282a153c2666aa",
   "image": {
     "width": 1600,
     "height": 1000
@@ -70,7 +70,7 @@
     }
   },
   "change_status": "changed",
-  "previous_sha256": "868b8e2ef01403064291b52de0886fe35c3a69b0ba1baf4ac63d79e62e979582",
+  "previous_sha256": "91e051469349d6693fa40f2e7cfbba6097ccac793582e9bc66d10aab85680ff9",
   "limitations": [
     "Uses the debug-only regression host to inject deterministic app state while rendering the production ModernEditorScreen and EditorViewModel.",
     "Renderer/video runtime pixels are not active in this fixed-tool state.",
