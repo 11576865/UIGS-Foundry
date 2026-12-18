@@ -28,7 +28,7 @@
     "evidence_level": "production-rendered",
     "browser": {
       "name": "chromium",
-      "version": "160.0.8195.19"
+      "version": "161.0.8219.4"
     },
     "target_url": "http://127.0.0.1:8765/",
     "viewport": {

@@ -28,7 +28,7 @@
     "evidence_level": "production-rendered",
     "browser": {
       "name": "chromium",
-      "version": "160.0.8195.19"
+      "version": "161.0.8219.4"
     },
     "target_url": "http://127.0.0.1:8765/",
     "viewport": {
@@ -61,8 +61,8 @@
       "settle_ms": 900
     }
   },
-  "change_status": "changed",
-  "previous_sha256": "08e0fa27bcc3c78370d8f7071d61ad5bf9aa84b9b6f435b3eb78fe8e78abbe7e",
+  "change_status": "unchanged",
+  "previous_sha256": "4c23bb2e08a0d0f569152d853b8a4d086fc59e7da2f691199fb5cbf4711d5ed5",
   "limitations": [
     "No user game assets are loaded."
   ],
