@@ -75,8 +75,8 @@
       "settle_ms": 500
     }
   },
-  "change_status": "changed",
-  "previous_sha256": "d6f081da9cb1064a5824552ff40afd1c5d9612416ee4611c9c32c1ef142afa9b",
+  "change_status": "unchanged",
+  "previous_sha256": "853b7c689c7cc9bb0578b0b81e1440698071679ebe75a3a87d398871b27e8f85",
   "limitations": [
     "Uses the debug-only regression host to inject deterministic app state, while rendering the production ModernEditorScreen and EditorViewModel.",
     "Renderer is disabled in this state; video/libass runtime pixels require a separate renderer-backed capture.",
